@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahulat — Home Services &amp; Everyday Needs</title>
+  <meta name="description" content="Sahulat: One app for everyday services in Pakistan. Book verified electricians, plumbers, AC technicians, healthcare, and tutors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Sahulat home" data-i18n-aria-label="brandHome">
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Sahulat</span>
+          <span class="brand-tagline" data-i18n="tagline">one app for everyday services</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#categories" class="nav-link" data-i18n="navServices">Services</a>
+        <a href="#providers" class="nav-link" data-i18n="navProviders">Providers</a>
+        <a href="#bookings" class="nav-link nav-bookings">
+          <span data-i18n="navBookings">My Bookings</span>
+          <span class="nav-badge" id="nav-bookings-count" aria-label="Total bookings">0</span>
+        </a>
+        <a href="#policies" class="nav-link" data-i18n="navPolicies">Policies</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-icon-pill"
+          id="lang-toggle"
+          aria-label="Toggle language between English and Urdu"
+          title="English / اردو"
+        >
+          <span id="lang-label">اردو</span>
+        </button>
+
+        <button
+          type="button"
+          class="btn-icon-pill"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          title="Toggle light or dark theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="heroBadge">Karachi Service Marketplace · FemHack 2026</span>
+            </div>
+            <h1 class="hero-title" data-i18n="heroTitle">Everyday home services, booked with clarity.</h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+              Explore vetted electricians, plumbers, AC technicians, home healthcare, bill support, and tutors across 12 Karachi neighbourhoods with upfront PKR ranges.
+            </p>
+
+            <form class="hero-search-form" id="hero-search-form" role="search">
+              <div class="search-input-wrap">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <label for="hero-search-input" class="sr-only" data-i18n="searchLabel">Search services, providers, or area</label>
+                <input
+                  type="search"
+                  id="hero-search-input"
+                  class="search-input"
+                  placeholder="Search plumber, AC repair, DHA, Gulshan..."
+                  data-i18n-placeholder="searchPlaceholder"
+                  autocomplete="off"
+                />
+              </div>
+              <button type="submit" class="btn btn-primary search-submit" data-i18n="searchBtn">Find Providers</button>
+            </form>
+
+            <div class="quick-tags" aria-label="Popular searches">
+              <span class="quick-tags-label" data-i18n="popularLabel">Popular:</span>
+              <button type="button" class="quick-tag" data-search="Electrician" data-i18n="quickElectrician">Electrician</button>
+              <button type="button" class="quick-tag" data-search="Plumber" data-i18n="quickPlumber">Plumber</button>
+              <button type="button" class="quick-tag" data-search="AC" data-i18n="quickAcRepair">AC Repair</button>
+              <button type="button" class="quick-tag" data-search="Cleaning" data-i18n="quickDeepCleaning">Deep Cleaning</button>
+            </div>
+          </div>
+
+          <aside class="hero-ledger" aria-label="Service highlights">
+            <div class="ledger-accent-bar" aria-hidden="true"></div>
+            <div class="ledger-header">
+              <span class="ledger-eyebrow" data-i18n="ledgerTitle">Catalog at a glance</span>
+              <span class="ledger-locale">Karachi · PKR</span>
+            </div>
+            <div class="ledger-rows">
+              <div class="ledger-row">
+                <span class="ledger-label" data-i18n="statProviders">Listed Specialists</span>
+                <span class="ledger-value" id="stat-providers-value">180</span>
+              </div>
+              <div class="ledger-row">
+                <span class="ledger-label" data-i18n="statAreas">Karachi Neighbourhoods</span>
+                <span class="ledger-value" id="stat-areas-value">12</span>
+              </div>
+              <div class="ledger-row">
+                <span class="ledger-label" data-i18n="statPricing">Everyday Services (PKR)</span>
+                <span class="ledger-value" id="stat-services-value">17</span>
+              </div>
+              <div class="ledger-row">
+                <span class="ledger-label" data-i18n="statReviews">Supplied Public Reviews</span>
+                <span class="ledger-value" id="stat-reviews-value">2,274</span>
+              </div>
+            </div>
+            <div class="ledger-footer">
+              <span class="ledger-footer-label" data-i18n="ledgerPayments">Listed payment options:</span>
+              <span class="ledger-payments-text">Raast · JazzCash · Easypaisa · Card · Wallet · Cash</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Service Categories -->
+    <section class="section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="categories-heading" data-i18n="categoriesTitle">Everyday Service Categories</h2>
+            <p class="section-subtitle" data-i18n="categoriesSubtitle">Choose a category to explore trusted professionals near you.</p>
+          </div>
+        </div>
+
+        <div class="categories-grid" role="list">
+          <button type="button" class="category-card" data-category="Home Services" role="listitem">
+            <div class="category-icon category-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <div class="category-body">
+              <div class="category-title-row">
+                <h3 class="category-title" data-i18n="catHome">Home Services</h3>
+                <span class="category-pill" data-cat-count="Home Services">Core</span>
+              </div>
+              <p class="category-desc" data-i18n="catHomeDesc">AC repair, electrician, plumber, deep cleaning, carpenter &amp; pest control.</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Health" role="listitem">
+            <div class="category-icon category-icon-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <div class="category-body">
+              <div class="category-title-row">
+                <h3 class="category-title" data-i18n="catHealth">Health</h3>
+                <span class="mini-count" data-cat-count="Health">0</span>
+              </div>
+              <p class="category-desc" data-i18n="catHealthDesc">GP consultation, lab test at home, physiotherapy &amp; dental check-up.</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Bills & Top-ups" role="listitem">
+            <div class="category-icon category-icon-green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <div class="category-body">
+              <div class="category-title-row">
+                <h3 class="category-title" data-i18n="catBills">Bills &amp; Top-ups</h3>
+                <span class="mini-count" data-cat-count="Bills & Top-ups">0</span>
+              </div>
+              <p class="category-desc" data-i18n="catBillsDesc">Electricity bill, gas bill, internet bill &amp; mobile top-up.</p>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Education" role="listitem">
+            <div class="category-icon category-icon-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="category-body">
+              <div class="category-title-row">
+                <h3 class="category-title" data-i18n="catEducation">Education</h3>
+                <span class="mini-count" data-cat-count="Education">0</span>
+              </div>
+              <p class="category-desc" data-i18n="catEducationDesc">Home tutor (Math), Quran tutor &amp; coding classes.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supplied clean service catalogue, with price ranges from the data pack -->
+    <section class="section" id="service-catalog" aria-labelledby="service-catalog-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="service-catalog-heading" data-i18n="serviceCatalogTitle">Browse all services</h2>
+            <p class="section-subtitle" data-i18n="serviceCatalogSubtitle">Explore the 17 listed services and their supplied starting ranges.</p>
+          </div>
+        </div>
+        <div class="service-catalog-grid" id="service-catalog-grid" aria-live="polite"></div>
+        <p class="catalog-note" data-i18n="serviceCatalogNote">Listed prices are estimates; the provider confirms the final quote before work starts.</p>
+      </div>
+    </section>
+
+    <!-- Provider Listing Section -->
+    <section class="section section-alt" id="providers" aria-labelledby="providers-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="providers-heading" data-i18n="providersTitle">Available Service Providers</h2>
+            <p class="section-subtitle" id="providers-count" aria-live="polite">Loading providers...</p>
+          </div>
+          <button type="button" class="btn btn-outline-blue btn-sm hidden" id="reset-filters-btn" data-i18n="resetFilters">
+            Reset Filters
+          </button>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="category-pills" id="category-filter-pills" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-pill is-active" data-filter-category="All" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-pill" data-filter-category="Home Services" data-i18n="catHome">Home Services</button>
+            <button type="button" class="filter-pill" data-filter-category="Health" data-i18n="catHealth">Health</button>
+            <button type="button" class="filter-pill" data-filter-category="Bills & Top-ups" data-i18n="catBills">Bills &amp; Top-ups</button>
+            <button type="button" class="filter-pill" data-filter-category="Education" data-i18n="catEducation">Education</button>
+          </div>
+
+          <div class="filter-controls">
+            <div class="select-wrap">
+              <label for="service-filter" class="sr-only" data-i18n="filterServiceLabel">Filter by service</label>
+              <select id="service-filter" class="form-select">
+                <option value="All">All Services</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <label for="area-filter" class="sr-only" data-i18n="filterAreaLabel">Filter by area</label>
+              <select id="area-filter" class="form-select">
+                <option value="All">All Areas</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <label for="sort-filter" class="sr-only" data-i18n="sortLabel">Sort providers</label>
+              <select id="sort-filter" class="form-select">
+                <option value="rating" data-i18n="sortRating">Top Rated</option>
+                <option value="experience" data-i18n="sortExperience">Most Experienced</option>
+                <option value="priceAsc" data-i18n="sortPrice">Lowest Price</option>
+                <option value="newest" data-i18n="sortNewest">Newest Joined</option>
+              </select>
+            </div>
+
+            <label class="checkbox-pill">
+              <input type="checkbox" id="verified-filter" />
+              <span data-i18n="verifiedOnly">Verified only</span>
+            </label>
+
+            <label class="checkbox-pill">
+              <input type="checkbox" id="favorites-filter" />
+              <span data-i18n="savedOnly">Saved</span>
+              <span class="mini-count" id="favorites-count">0</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Providers Grid -->
+        <div class="providers-grid" id="providers-grid"></div>
+
+        <!-- Pagination Load More -->
+        <div class="load-more-wrap hidden" id="load-more-wrap">
+          <button type="button" class="btn btn-outline-blue" id="load-more-btn">Load More Providers</button>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="providers-empty">
+          <div class="empty-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </div>
+          <h3 class="empty-title" data-i18n="emptyProvidersTitle">No matching providers found</h3>
+          <p class="empty-desc" data-i18n="emptyProvidersDesc">Try clearing your search keyword or selecting a different area or category.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn" data-i18n="resetFilters">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Bookings Section -->
+    <section class="section" id="bookings" aria-labelledby="bookings-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="bookings-heading" data-i18n="bookingsTitle">My Bookings</h2>
+            <p class="section-subtitle" data-i18n="bookingsSubtitle">Demo bookings stay on this page only and clear when you refresh.</p>
+          </div>
+          <div class="bookings-toolbar hidden" id="bookings-toolbar">
+            <label for="booking-search-input" class="sr-only" data-i18n="searchBookingsLabel">Search bookings</label>
+            <input
+              type="search"
+              id="booking-search-input"
+              class="form-input booking-search-input"
+              placeholder="Search ref, provider, area..."
+              data-i18n-placeholder="searchBookingsPlaceholder"
+            />
+          </div>
+        </div>
+
+        <div class="status-filter-row" id="booking-status-filters" role="group" aria-label="Filter bookings by status">
+          <button type="button" class="status-filter-chip is-active" data-status="All" data-i18n="statusAll">All</button>
+          <button type="button" class="status-filter-chip chip-pending" data-status="Pending" data-i18n="statusPending">Pending</button>
+          <button type="button" class="status-filter-chip chip-confirmed" data-status="Confirmed" data-i18n="statusConfirmed">Confirmed</button>
+          <button type="button" class="status-filter-chip chip-completed" data-status="Completed" data-i18n="statusCompleted">Completed</button>
+          <button type="button" class="status-filter-chip chip-cancelled" data-status="Cancelled" data-i18n="statusCancelled">Cancelled</button>
+        </div>
+
+        <div class="bookings-list" id="bookings-list"></div>
+
+        <div class="empty-state" id="bookings-empty">
+          <div class="empty-icon empty-icon-blue" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="empty-title" id="bookings-empty-title" data-i18n="emptyBookingsTitle">No bookings yet</h3>
+          <p class="empty-desc" id="bookings-empty-desc" data-i18n="emptyBookingsDesc">Select any verified provider above and click Book Now to schedule a visit.</p>
+          <a href="#providers" class="btn btn-primary" data-i18n="browseProvidersBtn">Browse Providers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policies & Help Centre (from sahulat_policies_faq.md) -->
+    <section class="section section-alt" id="policies" aria-labelledby="policies-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="policies-heading" data-i18n="policiesTitle">Sahulat Help Centre &amp; Policies</h2>
+            <p class="section-subtitle" data-i18n="policiesSubtitle">Task-provided demo rules. This frontend cannot process payments or contact support.</p>
+          </div>
+        </div>
+
+        <div class="policies-grid" id="policies-grid">
+          <article class="policy-card">
+            <h3 class="policy-title" data-i18n="policyPricingTitle">Pricing &amp; Payments</h3>
+            <p class="policy-text" data-i18n="policyPricingDesc">The displayed PKR amount is a range. The provider confirms the final quote before work starts; charging above it is not allowed and may be reported. Listed methods are Raast, JazzCash, Easypaisa, card, Sahulat Wallet, and cash on service. A failed payment after deduction should reverse within 24 hours; otherwise support escalates it. This demo does not take payments.</p>
+          </article>
+          <article class="policy-card">
+            <h3 class="policy-title" data-i18n="policyCancelTitle">Cancellations &amp; Rescheduling</h3>
+            <p class="policy-text" data-i18n="policyCancelDesc">Cancel or reschedule free up to 2 hours before the slot. After that, the fee is PKR 200 for Home Services and none for Health or Education. No late-fee rule is supplied for Bills &amp; Top-ups; contact support for guidance. This demo does not cancel or change a real booking.</p>
+          </article>
+          <article class="policy-card">
+            <h3 class="policy-title" data-i18n="policyRefundTitle">Refunds</h3>
+            <p class="policy-text" data-i18n="policyRefundDesc">A full refund applies if the provider does not arrive within 60 minutes of the booked slot. Incomplete work may qualify for up to 50% after support review within 48 hours. Completed and rated bookings are not refundable after 7 days. Refunds go to the original method: 3–5 working days for Raast or wallets, 7 days for cards.</p>
+          </article>
+          <article class="policy-card">
+            <h3 class="policy-title" data-i18n="policySupportTitle">Safety &amp; Support</h3>
+            <p class="policy-text" data-i18n="policySupportDesc">Verified providers passed ID checks. A female provider may be requested for home visits where available. AI support is listed as 24/7; human support is 9am–9pm. Urgent safety issues are escalated immediately. This demo cannot contact support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-name" data-i18n="brandName">Sahulat</span>
+        </div>
+        <p class="footer-copy" data-i18n="footerCopy">
+          Household services made simple, transparent, and accessible across Pakistan.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#categories" data-i18n="navServices">Services</a>
+        <a href="#providers" data-i18n="navProviders">Providers</a>
+        <a href="#bookings" data-i18n="navBookings">My Bookings</a>
+        <a href="#policies" data-i18n="navPolicies">Policies</a>
+      </div>
+
+      <div class="footer-meta">
+        <span>FemHack 2026 · Sahulat Demo</span>
+        <span data-i18n="footerMeta">Synthetic data demo · No backend required</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Provider Profile Modal -->
+  <div class="modal-backdrop hidden" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-eyebrow" id="profile-category">Home Services</span>
+          <h2 class="modal-title" id="profile-modal-title">Provider Name</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="profile-modal" aria-label="Close provider details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="profile-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Booking Form Modal -->
+  <div class="modal-backdrop hidden" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-eyebrow" data-i18n="bookingEyebrow">Schedule Appointment</span>
+          <h2 class="modal-title" id="booking-modal-title" data-i18n="bookingTitle">Book Service Provider</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="booking-modal" aria-label="Close booking form">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="booking-provider-banner" id="booking-provider-banner"></div>
+        <p class="field-hint demo-notice" role="status" data-i18n="demoBookingNotice">Saved locally on this device (localStorage). No backend or payment is sent.</p>
+
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="booking-name" class="form-label">
+                <span data-i18n="labelName">Full Name</span> <span class="required-mark">*</span>
+              </label>
+              <input
+                type="text"
+                id="booking-name"
+                name="name"
+                class="form-input"
+                placeholder="e.g., Zainab Fatima"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="booking-phone" class="form-label">
+                <span data-i18n="labelPhone">Phone Number</span> <span class="required-mark">*</span>
+              </label>
+              <input
+                type="tel"
+                id="booking-phone"
+                name="phone"
+                class="form-input"
+                placeholder="0300-1234567"
+                autocomplete="tel"
+                required
+              />
+              <span class="field-error" id="error-phone" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="booking-area" class="form-label">
+                <span data-i18n="labelArea">Area / Neighbourhood</span> <span class="required-mark">*</span>
+              </label>
+              <select id="booking-area" name="area" class="form-select" required>
+                <option value="">Select an area</option>
+              </select>
+              <span class="field-error" id="error-area" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="booking-date" class="form-label">
+                <span data-i18n="labelDate">Preferred Date</span> <span class="required-mark">*</span>
+              </label>
+              <input type="date" id="booking-date" name="date" class="form-input" required />
+              <span class="field-error" id="error-date" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="booking-slot" class="form-label">
+                <span data-i18n="labelSlot">Time Slot</span> <span class="required-mark">*</span>
+              </label>
+              <select id="booking-slot" name="slot" class="form-select" required>
+                <option value="">Choose a time slot</option>
+              </select>
+              <span class="field-hint" id="slot-availability-hint"></span>
+              <span class="field-error" id="error-slot" role="alert"></span>
+            </div>
+
+
+            <div class="form-field form-field-full">
+              <div class="label-row">
+                <label for="booking-notes" class="form-label">
+                  <span data-i18n="labelNotes">Service Notes</span> <span class="required-mark">*</span>
+                </label>
+                <span class="char-counter" id="notes-counter">0 / 300</span>
+              </div>
+              <textarea
+                id="booking-notes"
+                name="notes"
+                class="form-textarea"
+                rows="3"
+                maxlength="300"
+                placeholder="Describe your issue or service requirement (min 5 characters)..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-notes" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="estimate-summary-bar" id="booking-estimate-box" aria-live="polite">
+            <span data-i18n="estimatedTotalLabel">Estimated Service Range:</span>
+            <strong id="booking-estimate-value">PKR 0</strong>
+          </div>
+
+          <div class="form-alert-error hidden" id="form-summary-error" role="alert"></div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline-blue" data-close-modal="booking-modal" data-i18n="cancelBtn">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="booking-submit-btn" data-i18n="confirmBookingBtn">Confirm Booking</button>
+          </div>
+        </form>
+
+        <!-- Booking Success State -->
+        <div class="booking-success hidden" id="booking-success" aria-live="polite">
+          <div class="success-icon-circle" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h3 class="success-title" id="booking-success-title" data-i18n="bookingSuccessTitle">Demo Booking Preview Created</h3>
+          <p class="field-hint demo-notice" data-i18n="demoSuccessNotice">Nothing was sent to a provider or saved after refresh.</p>
+          <p class="success-desc" id="booking-success-summary"></p>
+          <div class="success-actions">
+            <button type="button" class="btn btn-outline-blue" id="copy-ref-btn" data-i18n="copyRefBtn">Copy Reference</button>
+            <button type="button" class="btn btn-outline-blue" data-close-modal="booking-modal" data-i18n="keepBrowsingBtn">Keep Browsing</button>
+            <button type="button" class="btn btn-primary" id="view-bookings-after-submit" data-i18n="viewMyBookingsBtn">View My Bookings</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rate & Review Modal -->
+  <div class="modal-backdrop hidden" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-eyebrow" data-i18n="reviewEyebrow">Service Feedback</span>
+          <h2 class="modal-title" id="review-modal-title" data-i18n="reviewTitle">Rate Your Experience</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="review-modal" aria-label="Close review form">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="review-provider-line" id="review-provider-line"></p>
+        <form id="review-form" novalidate>
+          <fieldset class="star-fieldset">
+            <legend class="form-label" data-i18n="ratingLabel">Rating</legend>
+            <div class="star-rating-picker" id="star-rating-picker" role="radiogroup" aria-label="Select rating from 1 to 5 stars">
+              <button type="button" class="star-btn is-selected" data-star="1" aria-label="1 star">★</button>
+              <button type="button" class="star-btn is-selected" data-star="2" aria-label="2 stars">★</button>
+              <button type="button" class="star-btn is-selected" data-star="3" aria-label="3 stars">★</button>
+              <button type="button" class="star-btn is-selected" data-star="4" aria-label="4 stars">★</button>
+              <button type="button" class="star-btn is-selected" data-star="5" aria-label="5 stars">★</button>
+            </div>
+          </fieldset>
+
+          <div class="form-field" style="margin-top: 16px;">
+            <label for="review-comment" class="form-label" data-i18n="reviewCommentLabel">Your Review</label>
+            <textarea
+              id="review-comment"
+              class="form-textarea"
+              rows="3"
+              maxlength="240"
+              placeholder="How was the punctuality, quality, and pricing?"
+              required
+            ></textarea>
+            <span class="field-error" id="error-review-comment" role="alert"></span>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline-blue" data-close-modal="review-modal" data-i18n="cancelBtn">Cancel</button>
+            <button type="submit" class="btn btn-primary" data-i18n="submitReviewBtn">Submit Review</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications & Screen Reader Announcer -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="false"></div>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="catalog-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
+
+
