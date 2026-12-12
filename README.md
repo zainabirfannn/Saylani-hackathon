@@ -44,3 +44,6 @@ A responsive, accessible front-end web application for **Sahulat** ("one app for
 `catalog-data.js` adds the 17 clean service price ranges and the 2,274 supplied reviews, joined to providers through booking records. Reviews are shown without customer names or booking IDs. The existing `data.js` continues to provide the 180-provider catalogue and 3,166 availability slots.
 
 The pack also contains 8,073 bookings, 5,088 payments, 1,200 customer profiles, 40 support requests, and booking lookup examples. Safe row totals and anonymous booking-status, payment-method, and language-preference summaries are retained in `catalog-data.js`. Individual records are not loaded into this public frontend: those files include customer contact details, support messages, and transaction-level information. The data is synthetic, but publishing those fields in browser code would still make them visible to every visitor. No backend, account, API, or payment flow is added.
+
+
+https://zainabirfannn.github.io/Saylani-hackathon/
